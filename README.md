@@ -124,4 +124,4 @@ mutation {
 - Use `python -m pip` to ensure you are using the same Python interpreter as Django.
 - For production, switch from SQLite to a proper database such as PostgreSQL.
 - If you add new fields or change existing models, always create a new migration.
-# graphql-shops
+
