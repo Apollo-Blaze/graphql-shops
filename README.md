@@ -111,6 +111,19 @@ mutation {
 }
 ```
 
+## Requirements
+
+- Python 3.x
+- Django
+- Graphene-Django
+- Graphene
+
+See `requirements.txt` for specific versions.
+
+## License
+
+This project is licensed under the MIT License.
+
 ## Notes
 
 - The project currently uses SQLite via `core/settings.py`.
